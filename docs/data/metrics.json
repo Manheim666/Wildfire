@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:08:50.458466+00:00Z",
+  "generated_at": "2026-12-03T01:19:16.022040+00:00Z",
   "prediction_horizon_days": 30,
   "target": "Daily probability of a NASA FIRMS wildfire detection within the city risk area",
   "selected_model": "CatBoost_Optuna",
